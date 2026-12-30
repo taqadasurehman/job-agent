@@ -64,14 +64,3 @@ Paste `agent.py` into any AI assistant and ask:
 2. "What happens if a tool raises an error?"
 3. "Why is there a `max_steps` limit?"
 
-## Your Week 1 assignment
-
-Make your own copy, clone it, run it with `uv`, then **change one thing**: put your own skills in `profile.md`, or change the rules in `agent.py`.
-Commit and push it, then submit your repo link in the classroom.
-
-## Good to know
-
-- Jobs come from [Himalayas](https://himalayas.app) and are searched worldwide for remote roles. Always read the full job post to confirm its location and eligibility requirements before applying.
-- Drafts are saved in `applications/`, which stays on your computer and is not uploaded to GitHub.
-- This repo is public. Keep your phone number, email and address out of `profile.md`.
-- Free keys have daily limits. OpenRouter allows about 50 free requests a day, and one run uses around 5.
