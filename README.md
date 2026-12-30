@@ -1,7 +1,7 @@
 # Job-Hunting Agent
 
 An AI agent that **finds a job opening, drafts an application and tracks it**.
-It is a model, three tools and a loop. The idea came from a student in our course.
+It is a model, three tools and a loop.
 
 It never sends anything. You read the draft, fix it, and decide.
 
